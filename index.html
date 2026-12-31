@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MonSy - Budget Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <h1><span>Ⅱ</span> MonSy</h1>
+            <p>Your money, made easy.</p>
+        </div>
+
+        <nav>
+            <a onclick="showPage('dashboard')">⌂ Dashboard</a>
+            <a onclick="showPage('assets')">♧ Assets</a>
+            <a class="active" onclick="showPage('budget')">◷ Budget</a>
+            <a onclick="showPage('expenses')">▣ Expenses</a>
+            <a onclick="showPage('transfer')">➤ Transfer</a>
+            <a onclick="showPage('transactions')">☷ Transactions</a>
+
+            <div class="menu-title">⊕ Add Record</div>
+            <a onclick="showPage('income')">▣ Income</a>
+            <a onclick="showPage('addexpense')">▣ Expenses</a>
+            <a onclick="showPage('savings')">♧ Savings</a>
+        </nav>
+
+        <div class="bottom-menu">
+            <a onclick="showPage('help')">ⓘ Help</a>
+            <a onclick="showPage('settings')">⚙ Settings</a>
+            <button class="logout" onclick="logout()">⇥ Logout</button>
+        </div>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <div id="content"></div>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

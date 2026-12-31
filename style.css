@@ -1,0 +1,289 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f6f8;
+    color: #242a32;
+}
+
+.app {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+    width: 285px;
+    background: #f1f2f4;
+    padding: 28px 22px;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+}
+
+.logo {
+    margin-bottom: 30px;
+}
+
+.logo h1 {
+    font-size: 30px;
+}
+
+.logo h1 span {
+    color: #32b99b;
+}
+
+.logo p {
+    color: #9ca3af;
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+nav a,
+.bottom-menu a {
+    display: block;
+    padding: 12px;
+    text-decoration: none;
+    color: #555d65;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 9px;
+}
+
+nav a:hover,
+nav a.active {
+    background: white;
+    color: #26aa91;
+}
+
+.menu-title {
+    margin-top: 18px;
+    padding: 12px;
+    color: #858b94;
+}
+
+.bottom-menu {
+    margin-top: auto;
+    border-top: 1px solid #ddd;
+    padding-top: 20px;
+}
+
+.logout {
+    width: 100%;
+    background: transparent;
+    color: #303640;
+    border: 1px solid #d4d6db;
+    padding: 14px;
+    border-radius: 10px;
+    margin-top: 12px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* MAIN CONTENT */
+
+.main-content {
+    flex: 1;
+    min-width: 0;
+    padding: 40px 50px;
+    overflow-x: auto;
+}
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.page-header h1 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.page-header p {
+    color: #7b828b;
+}
+
+select,
+input {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+    background: white;
+}
+
+.actions {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+button {
+    border: none;
+    padding: 13px 20px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.budget-btn {
+    background: #ffe58e;
+    color: #4b421c;
+}
+
+.saving-btn {
+    background: #a4ead8;
+    color: #146b5b;
+}
+
+/* TABLES */
+
+.section-title {
+    font-size: 23px;
+    margin: 20px 0 12px;
+}
+
+.table-box {
+    background: white;
+    border-radius: 14px;
+    overflow-x: auto;
+    margin-bottom: 55px;
+    border: 1px solid #e9e9e9;
+    box-shadow: 0 2px 5px #00000008;
+}
+
+table {
+    width: 100%;
+    min-width: 850px;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+th, td {
+    padding: 15px 18px;
+    border: none;
+}
+
+th {
+    background: #fff9df;
+    color: #2ca68b;
+}
+
+.expense-table th {
+    background: #ffe5eb;
+    color: #c66d83;
+}
+
+td:first-child,
+th:first-child {
+    text-align: left;
+    font-weight: bold;
+}
+
+tr:nth-child(even) {
+    background: #f8fafc;
+}
+
+.total-row {
+    font-weight: bold;
+}
+
+.highlight {
+    background: #fff6d9;
+    color: #92812e;
+}
+
+/* FORMS AND CARDS */
+
+.form-box {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    max-width: 550px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-box label {
+    font-weight: bold;
+}
+
+.form-box button {
+    background: #36b99a;
+    color: white;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px #00000008;
+}
+
+.card h3 {
+    color: #777;
+    font-size: 15px;
+}
+
+.card h2 {
+    margin-top: 15px;
+    color: #26aa91;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 850px) {
+    .sidebar {
+        width: 210px;
+        padding: 20px 12px;
+    }
+
+    .main-content {
+        padding: 25px 18px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media(max-width: 600px) {
+    .app {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+
+    .bottom-menu {
+        margin-top: 15px;
+    }
+
+    .page-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
